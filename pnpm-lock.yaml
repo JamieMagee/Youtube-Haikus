@@ -21,8 +21,8 @@ importers:
         specifier: 2.0.9
         version: 2.0.9
       '@types/google-apps-script':
-        specifier: 2.0.18
-        version: 2.0.18
+        specifier: 2.0.19
+        version: 2.0.19
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -595,8 +595,8 @@ packages:
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
 
-  '@types/google-apps-script@2.0.18':
-    resolution: {integrity: sha512-6AeHF9z5waNshMMgb+crW+EIRuwEOdSzwZOcjOkqbddH4t1sXRgeoCJcrgdsT564gekrsXDTDIevzDdvkTpi5w==}
+  '@types/google-apps-script@2.0.19':
+    resolution: {integrity: sha512-H6TarjIyNH9toktEQdqfj8fSySOTUS+jcH92fEijHsfKtjkgXauK8KaGbn7NzrV9fjpRDVVtGPpwEFUeIwLdyQ==}
 
   '@types/mute-stream@0.0.1':
     resolution: {integrity: sha512-0yQLzYhCqGz7CQPE3iDmYjhb7KMBFOP+tBkyw+/Y2YyDI5wpS7itXXxneN1zSsUwWx3Ji6YiVYrhAnpQGS/vkw==}
@@ -2147,7 +2147,7 @@ snapshots:
 
   '@tsconfig/strictest@2.0.9': {}
 
-  '@types/google-apps-script@2.0.18': {}
+  '@types/google-apps-script@2.0.19': {}
 
   '@types/mute-stream@0.0.1':
     dependencies:
